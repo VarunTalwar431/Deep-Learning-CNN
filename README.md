@@ -1,7 +1,5 @@
 # Deep Learning for Image Classification — CNN & Vision Transformer
 
-**University of Alberta 
-
 ## Overview
 
 This project explores deep learning for image classification on the CIFAR-10 dataset. It compares convolution-based and attention-based neural networks, as well as different transfer learning strategies.
